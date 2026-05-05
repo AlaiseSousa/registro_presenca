@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Convite BioTrack</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #1a0025, #05010a);
+  font-family: Poppins, sans-serif;
+  padding: 20px;
+}
+
+/* CARD MAIOR */
+.card {
+  width: 520px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #3a0448, #1a0626, #0b0115);
+  box-shadow: 0 25px 80px rgba(0,0,0,0.7);
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 26px 18px 10px;
+  color: #fff;
+}
+
+.date {
+  font-weight: 900;
+  color: #f5c800;
+  letter-spacing: 3px;
+  font-size: 18px;
+}
+
+.school {
+  font-size: 11px;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 14px;
+  background: #e84600;
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 5px 16px;
+  border-radius: 8px;
+  letter-spacing: 2px;
+}
+
+/* TITULO MAIOR */
+.title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 84px;
+  text-align: center;
+  color: #fff;
+  letter-spacing: 4px;
+  margin-top: 10px;
+}
+
+/* IMAGENS MAIORES */
+.images {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 18px;
+  padding: 10px 25px;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #e84600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  overflow: hidden;
+}
+
+.circle img {
+  width: 80%;
+  object-fit: contain;
+}
+
+/* TEXTO */
+.info {
+  text-align: center;
+  color: #fff;
+  font-size: 13px;
+  margin-top: 14px;
+  line-height: 1.6;
+  opacity: 0.9;
+  padding: 0 25px;
+}
+
+/* LOCAL */
+.label {
+  text-align: center;
+  color: #fff;
+  font-weight: 800;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* REMETENTE (NOVO ESTILO) */
+.sender {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.sender small {
+  color: #bbb;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.name {
+  display: inline-block;
+  margin-top: 6px;
+  background: linear-gradient(135deg, #ffd700, #caa200);
+  color: #1a0626;
+  padding: 8px 18px;
+  font-weight: 800;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 18px;
+}
+
+.funding {
+  width: 150px;
+  opacity: 0.95;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+
+  .card {
+    width: 95%;
+  }
+
+  .title {
+    font-size: 64px;
+  }
+
+  .circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .date {
+    font-size: 15px;
+  }
+
+  .info {
+    font-size: 12px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="header">
+    <div class="date">8 DE MAIO • 14:10 • 2026</div>
+    <div class="school">EPAMG – Escola Profissional e Artística da Marinha Grande</div>
+    <div class="badge">PROJETO</div>
+  </div>
+
+  <div class="title">BIOTRACK</div>
+
+  <div class="images">
+    <div class="circle">
+      <img src="logo_epamg_black.png" alt="EPAMG">
+    </div>
+
+    <div class="circle">
+      <img src="leitor-impressao-digital-1000-fingerprint.jpg" alt="Sensor">
+    </div>
+  </div>
+
+  <p class="info">
+    Sistema de presenças biométricas aplicado à modernização escolar.<br>
+    Projeto inovador desenvolvido no âmbito educativo.
+  </p>
+
+  <p class="label">LOCAL • SALA 3</p>
+
+  <!-- REMETENTE -->
+  <div class="sender">
+    <small>REMETENTE</small><br>
+    <div class="name">Tatiana Bragança</div>
+  </div>
+
+  <div class="footer">
+    <img class="funding" src="Logos_FINANCIAMENTO_PESSOAS2030_PT2030_UE-cores.png" alt="Financiamento">
+  </div>
+
+</div>
+
+</body>
+
+</html>
